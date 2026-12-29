@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="340" viewBox="0 0 850 340" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Apple SD Gothic Neo, system-ui, sans-serif" letter-spacing="-0.03em" text-anchor="middle" fill="#192b46">
+  <defs>
+    <g id="rack">
+      <rect width="144" height="35" rx="7" fill="#20385d"/>
+      <circle cx="17" cy="17" r="5" fill="#65e0ce"/>
+      <path d="M32 17h49m27-4v9m10-9v9m10-9v9" stroke="#9fbef9" stroke-width="4" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <rect x="1" y="4" width="265" height="330" rx="20" fill="#eff5ff"/>
+  <rect x="584" y="4" width="265" height="330" rx="20" fill="#eff5ff"/>
+  <g font-size="27" font-weight="bold">
+    <text x="133" y="48" fill="#2059d5">클라이언트</text>
+    <text x="716" y="48">서버</text>
+  </g>
+  <g font-size="16" fill="#516786" font-weight="bold">
+    <text x="133" y="72">Client</text>
+    <text x="716" y="72">Server</text>
+  </g>
+  <rect x="39" y="98" width="162" height="106" rx="9" fill="#20385d"/>
+  <rect x="46" y="105" width="148" height="91" rx="4" fill="white"/>
+  <path d="M46 119h148" stroke="#dce9ff" stroke-width="10"/>
+  <path d="M29 209h184" stroke="#476798" stroke-width="8" stroke-linecap="round"/>
+  <text x="120" y="142" font-size="14" font-weight="bold">회원가입</text>
+  <path d="M78 153h84m-84 13h84" stroke="#c8dcff" stroke-width="8" stroke-linecap="round"/>
+  <rect x="99" y="177" width="42" height="10" rx="4" fill="#2864e8"/>
+  <rect x="181" y="129" width="50" height="90" rx="9" fill="white" stroke="#20385d" stroke-width="5"/>
+  <path d="M196 149h20m-20 11h20" stroke="#b2ccf9" stroke-width="5" stroke-linecap="round"/>
+  <rect x="194" y="173" width="24" height="9" rx="3" fill="#2864e8"/>
+  <circle cx="206" cy="208" r="3" fill="#20385d"/>
+  <use href="#rack" x="631" y="98"/><use href="#rack" x="631" y="139"/><use href="#rack" x="631" y="180"/>
+  <path d="M739 146h45l19 19v56h-64Z" fill="white" stroke="#2864e8" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M784 146v19h19" fill="#dae6ff" stroke="#2864e8" stroke-width="3"/>
+  <text x="771" y="198" font-size="20" font-weight="bold" fill="#2864e8">&lt;/&gt;</text>
+  <g font-weight="bold" font-size="21">
+    <text class="request-label" x="425" y="78" fill="#2059d5">① 회원가입 페이지 요청</text>
+    <text class="response-label" x="425" y="222">② 회원가입 페이지 리소스 응답</text>
+    <text x="133" y="253">내 기기의 웹 브라우저</text>
+    <text x="716" y="253">웹사이트의 웹 서버</text>
+  </g>
+  <g fill="none" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <path class="request-arrow" d="M282 137h286l-14-13m14 13-14 13" stroke="#2864e8"/>
+    <path class="response-arrow" d="M568 182H282l14-13m-14 13 14 13" stroke="#20385d"/>
+  </g>
+  <g font-size="19" font-weight="500">
+    <text class="request-label" x="425" y="111">“회원가입 화면을 열고 싶어요.”</text>
+    <text class="response-label" x="425" y="299" font-size="17">HTML에 연결된 CSS와 이미지도</text>
+    <text class="response-label" x="425" y="322" font-size="17">각각 요청해 받아옵니다.</text>
+    <text x="133" y="285">받은 리소스를 조합해</text>
+    <text x="133" y="310">회원가입 화면을 표시합니다.</text>
+    <text x="716" y="285">브라우저가 요청한 파일을</text>
+    <text x="716" y="310">응답으로 보냅니다.</text>
+  </g>
+  <g class="response-label" font-size="17" font-weight="bold">
+    <rect x="286" y="237" width="72" height="35" rx="8" fill="#fff0e6"/>
+    <rect x="389" y="237" width="72" height="35" rx="8" fill="#e6efff"/>
+    <rect x="491" y="237" width="73" height="35" rx="8" fill="#e1f6ee"/>
+    <text x="322" y="261" fill="#b44718">HTML</text>
+    <text x="425" y="261" fill="#2458bf">CSS</text>
+    <text x="527" y="261" fill="#087653">이미지</text>
+  </g>
+</svg>

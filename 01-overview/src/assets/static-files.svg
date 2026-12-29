@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="194" viewBox="0 0 850 194" font-family="Pretendard, Noto Sans KR, Malgun Gothic, sans-serif" letter-spacing="-.03em" fill="#192b46" font-size="18">
+  <g transform="translate(551 0)">
+  <rect x="2" y="2" width="295" height="190" rx="14" fill="#eff5ff"/>
+  <text x="149" y="32" font-size="21" font-weight="700" text-anchor="middle">서버에 저장된 파일</text>
+  <g fill="white">
+    <rect x="15" y="46" width="269" height="40" rx="6"/>
+    <rect x="15" y="93" width="269" height="40" rx="6"/>
+    <rect x="15" y="140" width="269" height="40" rx="6"/>
+  </g>
+  <g font-weight="600">
+    <text x="65" y="72">signup.html</text><text x="210" y="72" fill="#b44718">구조</text>
+    <text x="65" y="119">style.css</text><text x="210" y="119" fill="#2458bf">디자인</text>
+    <text x="65" y="166">logo.png</text><text x="210" y="166" fill="#087653">이미지</text>
+  </g>
+  <path d="M34 59l-7 7 7 7m13-14 7 7-7 7m-4-17-5 20" stroke="#d65d27" stroke-width="3" fill="none"/>
+  <rect x="28" y="102" width="24" height="22" rx="5" fill="#2864e8"/>
+  <path d="M33 110h14m-14 6h9" stroke="white" stroke-width="2"/>
+    <g id="logo"><circle cx="40" cy="160" r="13" fill="#087653"/><path d="M33 160l5 5 9-10" fill="none" stroke="white" stroke-width="3"/></g>
+  </g>
+  <g transform="translate(-22 0)" text-anchor="middle" font-weight="700" font-size="19">
+    <text class="request-label" x="436" y="49">① 필요한 파일 요청</text>
+    <text class="response-label" x="436" y="156" fill="#2458bf">② 저장된 내용 그대로 전송</text>
+  </g>
+  <g fill="none" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <path class="request-arrow" d="M295 71H533l-12-12m12 12-12 12" stroke="#20385d"/>
+    <path class="response-arrow" d="M533 117H295l12-12m-12 12 12 12" stroke="#2864e8"/>
+  </g>
+  <g transform="translate(-573 0)">
+  <rect x="576" y="3" width="271" height="188" rx="12" stroke="#20385d" stroke-width="3" fill="white"/>
+  <path d="M576 36V15q0-12 12-12h247q12 0 12 12v21" fill="#20385d"/>
+  <text x="711" y="26" fill="white" text-anchor="middle" font-weight="600">브라우저</text>
+  <use href="#logo" x="610" y="-99"/>
+  <text x="678" y="69" font-size="22" font-weight="700">회원가입</text>
+  <g fill="#f6f9ff" stroke="#b9cef9">
+    <rect x="598" y="85" width="227" height="39" rx="6"/>
+    <rect x="598" y="134" width="227" height="39" rx="6"/>
+  </g>
+  <text x="610" y="111">비밀번호</text><text x="610" y="160">비밀번호 확인</text>
+  </g>
+</svg>

@@ -1,0 +1,11 @@
+/.git-init-backup/
+/*.zip
+node_modules/
+dist/
+.vite/
+.env*
+*.local
+/01-overview/src/assets/signup-response.png
+# Enable each chapter when it is ready.
+/[0-9][0-9]-*/
+!/01-overview/
