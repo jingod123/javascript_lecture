@@ -11,6 +11,8 @@ dist/
 !/01-overview/
 !/02-syntax/
 !/03-functions/
+!/04-objects-json/
+/04-objects-json/lesson.html
 /03-functions/lesson.html
 /02-syntax/lesson.html
 /02-syntax/src/assets/signup-response.png
