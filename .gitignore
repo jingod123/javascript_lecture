@@ -13,6 +13,8 @@ dist/
 !/03-functions/
 !/04-objects-json/
 !/05-arrays/
+!/06-dom/
+/06-dom/lesson.html
 /05-arrays/lesson.html
 /04-objects-json/lesson.html
 /03-functions/lesson.html
