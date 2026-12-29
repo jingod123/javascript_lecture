@@ -10,6 +10,8 @@ dist/
 /[0-9][0-9]-*/
 !/01-overview/
 !/02-syntax/
+!/03-functions/
+/03-functions/lesson.html
 /02-syntax/lesson.html
 /02-syntax/src/assets/signup-response.png
 /02-syntax/src/assets/profile.gif
