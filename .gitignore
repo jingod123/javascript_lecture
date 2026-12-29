@@ -9,3 +9,13 @@ dist/
 # Enable each chapter when it is ready.
 /[0-9][0-9]-*/
 !/01-overview/
+!/02-syntax/
+/02-syntax/lesson.html
+/02-syntax/src/assets/signup-response.png
+/02-syntax/src/assets/profile.gif
+/02-syntax/src/assets/profile.png
+/02-syntax/src/assets/www.png
+/02-syntax/src/assets/mosaic.png
+/02-syntax/src/assets/ncsa.png
+/02-syntax/src/assets/page-response.svg
+/02-syntax/src/assets/password-response.svg

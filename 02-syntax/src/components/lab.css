@@ -1,0 +1,16 @@
+.lab{font-size:21px;word-break:keep-all}
+.bench{display:grid;grid-template-columns: 1.75fr 1fr;gap:14px;margin:14px 0 10px}
+.bench>div{height:226px;display:flex;flex-direction:column;border-radius:12px;background:#eff5ff;overflow:hidden}
+.bench>div:first-child{background:#14233d;color:white}
+.lab header,.lab footer{display:flex;align-items:center;gap:10px;line-height:1.3;font-size:17px;font-weight:700}
+.lab header{padding:10px 15px}
+.lab button{background:#e2ecff;color:#174ca3;border-radius:7px;font-size:16px;padding:6px 12px;white-space:nowrap}
+.lab header button:first-child{margin-left:auto}
+.lab button.go{background:var(--blue);color:white}
+.lab button:hover{filter:brightness(.9)}
+.lab textarea,.lab output{flex:1;min-height:0;overflow:auto;padding:4px 15px 12px;font:17px/1.26 Consolas,monospace;letter-spacing:0;white-space:pre-wrap;overflow-wrap:anywhere;text-transform:none;resize:none;background:transparent;color:inherit}
+.lab textarea:focus{outline:2px solid #73aaff;outline-offset:-3px}
+.lab label{padding:10px 15px 0;font-size:16px;font-weight:bold}
+.lab input{display:block;width:100%;border:1px solid #bbceef;border-radius:6px;padding:5px 9px;margin-top:4px;font-size:18px}
+.lab footer span{flex:1;font-weight:500}
+@media(max-width:760px){.reading-view .bench{grid-template-columns:1fr}}
