@@ -12,6 +12,8 @@ dist/
 !/02-syntax/
 !/03-functions/
 !/04-objects-json/
+!/05-arrays/
+/05-arrays/lesson.html
 /04-objects-json/lesson.html
 /03-functions/lesson.html
 /02-syntax/lesson.html
